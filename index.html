@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>According to Ditter</title>
+  <meta name="theme-color" content="#2A0D11">
+  <link rel="icon" href="/assets/icon-192.png">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1 class="brand">According to Ditter</h1>
+      <p class="tag">Where Darkness and Fear Meet the Power of Redemption</p>
+      <nav class="nav" aria-label="Primary">
+        <a href="#podcast">Podcast</a>
+        <a href="#books">Books</a>
+        <a href="#movies">Movie News</a>
+        <a href="#about">About</a>
+        <a href="#subscribe">Subscribe</a>
+        <a href="https://www.imdb.com/name/nm15754179/" target="_blank" rel="noopener">IMDb</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- HOMEPAGE: only hero + clean sections, NO books grid on the front page -->
+    <section id="podcast" class="card">
+      <h2>Podcast</h2>
+      <p class="small">Episodes launching soon. Subscribe for the premiere date.</p>
+    </section>
+
+    <section id="movies" class="card">
+      <h2>Movie News</h2>
+      <p>Production updates and behind-the-scenes notes will appear here.</p>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p>USA Today bestselling author of romantic thrillers and faith-tinged suspense. This is the official hub for books, film updates, and the According to Ditter podcast.</p>
+      <div class="about-skin">
+        <p class="small">Prefer products? Visit the skincare shop.</p>
+        <a class="btn" href="https://ditterkellen.com/shop" target="_blank" rel="noopener">Visit Skincare Shop</a>
+      </div>
+    </section>
+
+    <section id="subscribe" class="card">
+      <h2>Subscribe</h2>
+      <p class="small">Get release alerts (about every 1–2 months). No spam — unsubscribe anytime.</p>
+      <form name="subscribe" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="subscribe">
+        <p class="hidden"><label>Don’t fill this out: <input name="bot-field"></label></p>
+        <div class="row">
+          <p><label>First name<br><input type="text" name="firstName" required></label></p>
+          <p><label>Email<br><input type="email" name="email" required></label></p>
+        </div>
+        <p><button class="btn" type="submit">Subscribe</button></p>
+      </form>
+    </section>
+
+    <section class="card socials">
+      <h2>Follow</h2>
+      <div class="grid socials-grid">
+        <a class="btn" href="https://www.facebook.com/AuthorDitterKellen/" target="_blank" rel="noopener">Facebook</a>
+        <a class="btn" href="https://www.instagram.com/authorditterkellen/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn" href="https://www.tiktok.com/@authorditterkellen" target="_blank" rel="noopener">TikTok</a>
+        <a class="btn" href="https://www.youtube.com/c/DitterKellen" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn" href="https://www.bookbub.com/authors/ditter-kellen" target="_blank" rel="noopener">BookBub</a>
+        <a class="btn" href="https://pin.it/5xUwo5y" target="_blank" rel="noopener">Pinterest</a>
+        <a class="btn" href="https://www.linkedin.com/in/ann-stiller-8200b034a" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://www.amazon.com/Ditter-Kellen/e/B00A6X4AH0/" target="_blank" rel="noopener">Amazon Author</a>
+      </div>
+    </section>
+
+    <!-- BOOKS TAB (only visible when user scrolls or taps "Books") -->
+    <section id="books" class="card books-card">
+      <h2>Books</h2>
+
+      <h3 class="series">The Elle Series</h3>
+      <div class="grid">
+        <article class="book">
+          <h4>I Am Elle</h4>
+          <a class="btn" href="https://www.amazon.com/s?k=I+Am+Elle+Ditter+Kellen" target="_blank" rel="noopener">Amazon</a>
+        </article>
+        <article class="book">
+          <h4>Elle Returns</h4>
+          <a class="btn" href="https://www.amazon.com/s?k=Elle+Returns+Ditter+Kellen" target="_blank" rel="noopener">Amazon</a>
+        </article>
+        <article class="book">
+          <h4>Elle Unleashed</h4>
+          <a class="btn" href="https://www.amazon.com/s?k=Elle+Unleashed+Ditter+Kellen" target="_blank" rel="noopener">Amazon</a>
+        </article>
+        <article class="book">
+          <h4>Elle Freed</h4>
+          <a class="btn" href="https://www.amazon.com/s?k=Elle+Freed+Ditter+Kellen" target="_blank" rel="noopener">Amazon</a>
+        </article>
+      </div>
+
+      <h3 class="series">The Enigma Series</h3>
+      <div class="grid">
+        <article class="book">
+          <h4>What Lies Beneath</h4>
+          <a class="btn" href="https://www.amazon.com/s?k=What+Lies+Beneath+Ditter+Kellen" target="_blank" rel="noopener">Amazon</a>
+        </article>
+        <article class="book">
+          <h4>Naura</h4>
+          <a class="btn" href="https://www.amazon.com/s?k=Naura+Ditter+Kellen" target="_blank" rel="noopener">Amazon</a>
+        </article>
+        <article class="book">
+          <h4>Vaulcron</h4>
+          <a class="btn" href="https://www.amazon.com/s?k=Vaulcron+Ditter+Kellen" target="_blank" rel="noopener">Amazon</a>
+        </article>
+      </div>
+
+      <h3 class="series">The Quick Chronicles</h3>
+      <div class="grid">
+        <article class="book">
+          <h4>The Silencer (Book One)</h4>
+          <a class="btn" href="https://www.amazon.com/s?k=The+Silencer+Ditter+Kellen" target="_blank" rel="noopener">Amazon</a>
+        </article>
+        <article class="book comingsoon">
+          <h4>The Prophet (Book Two)</h4>
+          <span class="small">Coming soon</span>
+        </article>
+      </div>
+
+      <h3 class="series">Standalone Titles</h3>
+      <div class="grid">
+        <article class="book">
+          <h4>Ruby and the Beast</h4>
+          <a class="btn" href="https://www.amazon.com/s?k=Ruby+and+the+Beast+Ditter+Kellen" target="_blank" rel="noopener">Amazon</a>
+        </article>
+        <article class="book">
+          <h4>The Girl Named Mud</h4>
+          <a class="btn" href="https://www.amazon.com/s?k=The+Girl+Named+Mud+Ditter+Kellen" target="_blank" rel="noopener">Amazon</a>
+        </article>
+      </div>
+
+      <h3 class="series">The Tribulation Trilogy</h3>
+      <div class="grid">
+        <article class="book comingsoon">
+          <h4>The First Three Years</h4>
+          <span class="small">Coming soon</span>
+        </article>
+        <article class="book comingsoon">
+          <h4>Book Two</h4>
+          <span class="small">Coming soon</span>
+        </article>
+        <article class="book comingsoon">
+          <h4>Book Three</h4>
+          <span class="small">Coming soon</span>
+        </article>
+      </div>
+
+      <p class="small center"><a href="https://www.amazon.com/Ditter-Kellen/e/B00A6X4AH0/" target="_blank" rel="noopener">See all books on Amazon →</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2025 Ditter Kellen
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>

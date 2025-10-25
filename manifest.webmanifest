@@ -1,0 +1,15 @@
+{
+  "name": "According to Ditter",
+  "short_name": "ATD",
+  "display": "standalone",
+  "start_url": "/",
+  "background_color": "#1F0C0F",
+  "theme_color": "#2A0D11",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
